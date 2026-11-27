@@ -1,3 +1,6 @@
 # 파이썬이 자동으로 만드는 임시 파일 (올릴 필요 없음)
 __pycache__/
 *.pyc
+
+# 비밀 정보(API 키 등)가 들어 있는 파일 → 절대 GitHub에 올리지 않음
+.streamlit/secrets.toml
